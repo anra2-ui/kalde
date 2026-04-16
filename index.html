@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalde - Kalkulator Cara'de</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="nlp-box">
+            <p>Input Kalimat (NLP):</p>
+            <input type="text" id="nlpInput" placeholder="Contoh: siapa namamu? atau 5 kali 2...">
+            <button onclick="processNLP()">Proses Perintah</button>
+            <div id="nlpStatus" class="status-msg"></div>
+        </div>
+
+        <div class="calculator">
+            <input type="text" id="display" readonly placeholder="0">
+            
+            <div class="buttons">
+                <button class="calc-btn top-btn" onclick="clearDisplay()">AC</button>
+                <button class="calc-btn top-btn" onclick="deleteLast()">DEL</button>
+                <button class="calc-btn top-btn" onclick="appendToDisplay('%')">%</button>
+                <button class="calc-btn operator" onclick="appendToDisplay('/')">÷</button>
+
+                <button class="calc-btn num-btn" onclick="appendToDisplay('7')">7</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('8')">8</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('9')">9</button>
+                <button class="calc-btn operator" onclick="appendToDisplay('*')">×</button>
+
+                <button class="calc-btn num-btn" onclick="appendToDisplay('4')">4</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('5')">5</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('6')">6</button>
+                <button class="calc-btn operator" onclick="appendToDisplay('-')">−</button>
+
+                <button class="calc-btn num-btn" onclick="appendToDisplay('1')">1</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('2')">2</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('3')">3</button>
+                <button class="calc-btn operator" onclick="appendToDisplay('+')">+</button>
+
+                <button class="calc-btn num-btn btn-zero" onclick="appendToDisplay('0')">0</button>
+                <button class="calc-btn num-btn" onclick="appendToDisplay('.')">,</button>
+                <button class="calc-btn operator" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
